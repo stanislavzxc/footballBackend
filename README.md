@@ -1,11 +1,11 @@
 # ⚽ footballBackend
 
 <p align="center">
-  <img src="https://shields.io" alt="FastAPI">
-  <img src="https://shields.io" alt="Python">
-  <img src="https://shields.io" alt="PostgreSQL">
-  <img src="https://shields.io" alt="Nginx">
-  <img src="https://shields.io" alt="Docker">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 </p>
 
 A high-performance, production-ready **FastAPI** backend for a football-focused web service. This repository features a comprehensive, multi-layered security infrastructure designed to handle high traffic, filter malicious actors, and protect database layers.
